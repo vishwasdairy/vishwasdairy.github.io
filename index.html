@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishwas Dairy | Pure Milk. Pure Vishwas.</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7fbff;color:#222}
+header{background:linear-gradient(135deg,#0757b8,#1597ff);color:#fff;text-align:center;padding:30px 15px}
+.logo{font-size:48px} header h1{margin:5px 0;font-size:32px} header p{margin:8px 0}
+.hero{text-align:center;padding:45px 20px;background:#fff}
+.hero h2{font-size:30px}.hero p{color:#666;line-height:1.6}
+.btn{display:inline-block;padding:14px 24px;margin:8px 5px;border:0;border-radius:30px;text-decoration:none;color:#fff;font-weight:bold;cursor:pointer}
+.whatsapp{background:#25D366}.call{background:#0757b8}.copy{background:#ff9800}
+.section{padding:30px 18px;max-width:700px;margin:auto}.section h2{text-align:center;margin-bottom:25px}
+.card{background:#fff;padding:22px;margin:15px 0;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.card h3{margin-top:0}.price{color:#0757b8;font-size:20px;font-weight:bold}
+label{display:block;font-weight:bold;margin-bottom:8px}
+select,input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font-size:16px;background:#fff}
+#totalPrice{background:#eaf5ff;padding:15px;border-radius:10px;font-size:20px;font-weight:bold;color:#0757b8;text-align:center}
+.note{background:#fff8e1;padding:14px;border-radius:10px;font-size:14px;line-height:1.5}
+.about{background:#eaf5ff;text-align:center;padding:35px 20px}.about p{line-height:1.7;color:#555}
+footer{background:#111;color:#fff;text-align:center;padding:25px 15px}footer p{margin:7px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🥛</div>
+<h1>Vishwas Dairy</h1>
+<p>Pure Milk. Pure Vishwas.</p>
+</header>
+
+<section class="hero">
+<h2>શુદ્ધ દૂધ, સાચો વિશ્વાસ ❤️</h2>
+<p>તમારા પરિવાર માટે તાજું અને ગુણવત્તાયુક્ત દૂધ અને dairy products.</p>
+<a class="btn whatsapp" href="https://wa.me/919081550731" target="_blank">💬 WhatsApp</a>
+<a class="btn call" href="tel:+919081550731">📞 Call Now</a>
+</section>
+
+<section class="section">
+<h2>અમારા Products 🥛</h2>
+<div class="card"><h3>🐃 Buffalo Milk</h3><p>દરરોજ તાજું અને શુદ્ધ ભેંસનું દૂધ.</p><div class="price">₹70 / Liter</div></div>
+<div class="card"><h3>🐄 Cow Milk</h3><p>તાજું અને ગુણવત્તાયુક્ત ગાયનું દૂધ.</p><div class="price">₹50 / Liter</div></div>
+<div class="card"><h3>🥣 Fresh Dahi</h3><p>તાજું અને સ્વાદિષ્ટ દહીં.</p><div class="price">Contact Us</div></div>
+<div class="card"><h3>🧀 Fresh Paneer</h3><p>શુદ્ધ દૂધમાંથી બનાવેલું તાજું પનીર.</p><div class="price">Contact Us</div></div>
+</section>
+
+<section class="section">
+<h2>🥛 Milk Subscription</h2>
+<div class="card">
+
+<label for="milkType">Milk Type</label>
+<select id="milkType" onchange="calculatePrice()">
+<option value="Buffalo Milk">Buffalo Milk</option>
+<option value="Cow Milk">Cow Milk</option>
+</select><br><br>
+
+<label for="quantity">Quantity</label>
+<select id="quantity" onchange="calculatePrice()">
+<option value="500 ml">500 ml</option>
+<option value="1 Liter">1 Liter</option>
+<option value="2 Liter">2 Liter</option>
+</select><br><br>
+
+<label for="startDate">Start Date</label>
+<input type="date" id="startDate"><br><br>
+
+<label for="customerName">તમારું નામ</label>
+<input type="text" id="customerName" placeholder="તમારું નામ લખો"><br><br>
+
+<label for="customerPhone">મોબાઇલ નંબર</label>
+<input type="tel" id="customerPhone" inputmode="numeric" maxlength="10" placeholder="10 digit mobile number"><br><br>
+
+<label for="customerAddress">સરનામું</label>
+<textarea id="customerAddress" placeholder="તમારું સંપૂર્ણ સરનામું લખો" rows="3"></textarea><br><br>
+
+<p id="totalPrice">💰 Total Price: ₹35</p>
+
+<p class="note">
+⚠️ જો આ page preview માં WhatsApp સીધું ન ખુલે, તો નીચેનું
+<strong>📋 Order Copy કરો</strong> દબાવો અને WhatsApp માં paste કરીને મોકલો.
+</p>
+
+<button class="btn whatsapp" type="button" onclick="openWhatsApp()">📲 WhatsApp પર Order કરો</button>
+<button class="btn copy" type="button" onclick="copyOrder()">📋 Order Copy કરો</button>
+
+</div>
+</section>
+
+<section class="about">
+<h2>About Vishwas Dairy</h2>
+<p>Vishwas Dairyનો હેતુ ગ્રાહકો સુધી શુદ્ધ, તાજું અને વિશ્વાસભર્યું dairy product પહોંચાડવાનો છે.</p>
+<p><b>Pure Milk. Pure Vishwas.</b></p>
+</section>
+
+<footer>
+<p>🥛 <b>Vishwas Dairy</b></p>
+<p>Pure Milk. Pure Vishwas.</p>
+<p>📞 Contact us for Milk Subscription</p>
+<p>© 2026 Vishwas Dairy</p>
+</footer>
+
+<script>
+const WHATSAPP_NUMBER = "919081550731";
+
+function getPrice() {
+  const milk = document.getElementById("milkType").value;
+  const quantity = document.getElementById("quantity").value;
+  let price = milk === "Buffalo Milk" ? 70 : 50;
+
+  if (quantity === "500 ml") price = price / 2;
+  else if (quantity === "2 Liter") price = price * 2;
+
+  return price;
+}
+
+function calculatePrice() {
+  const price = getPrice();
+  document.getElementById("totalPrice").textContent = "💰 Total Price: ₹" + price;
+}
+
+function makeOrderMessage() {
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const address = document.getElementById("customerAddress").value.trim();
+  const milk = document.getElementById("milkType").value;
+  const quantity = document.getElementById("quantity").value;
+  const date = document.getElementById("startDate").value;
+  const price = getPrice();
+
+  if (!name) { alert("કૃપા કરીને તમારું નામ લખો."); return null; }
+  if (!/^[0-9]{10}$/.test(phone)) { alert("કૃપા કરીને 10 digit mobile number લખો."); return null; }
+  if (!address) { alert("કૃપા કરીને તમારું સરનામું લખો."); return null; }
+  if (!date) { alert("કૃપા કરીને Start Date પસંદ કરો."); return null; }
+
+  return "Vishwas Dairy Order\n\n" +
+    "Name: " + name + "\n" +
+    "Mobile: " + phone + "\n" +
+    "Address: " + address + "\n\n" +
+    "Milk: " + milk + "\n" +
+    "Quantity: " + quantity + "\n" +
+    "Start Date: " + date + "\n" +
+    "Price: Rs. " + price;
+}
+
+function openWhatsApp() {
+  const message = makeOrderMessage();
+  if (!message) return;
+
+  // Normal HTTPS URL only. No whatsapp:// scheme.
+  const url = "https://api.whatsapp.com/send?phone=" +
+              WHATSAPP_NUMBER + "&text=" + encodeURIComponent(message);
+
+  window.location.href = url;
+}
+
+function copyOrder() {
+  const message = makeOrderMessage();
+  if (!message) return;
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(message).then(function() {
+      alert("✅ Order copy થઈ ગયો. હવે WhatsApp ખોલીને Paste કરો.");
+    }).catch(function() {
+      fallbackCopy(message);
+    });
+  } else {
+    fallbackCopy(message);
+  }
+}
+
+function fallbackCopy(text) {
+  const area = document.createElement("textarea");
+  area.value = text;
+  document.body.appendChild(area);
+  area.select();
+  document.execCommand("copy");
+  document.body.removeChild(area);
+  alert("✅ Order copy થઈ ગયો. હવે WhatsApp ખોલીને Paste કરો.");
+}
+
+calculatePrice();
+</script>
+</body>
+</html>
