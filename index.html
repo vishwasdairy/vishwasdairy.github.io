@@ -3,185 +3,1127 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Vishwas Dairy | Pure Milk. Pure Vishwas.</title>
+
+<meta name="description"
+content="Vishwas Dairy - Fresh, Pure and Trusted Milk delivered to your family.">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7fbff;color:#222}
-header{background:linear-gradient(135deg,#0757b8,#1597ff);color:#fff;text-align:center;padding:30px 15px}
-.logo{font-size:48px} header h1{margin:5px 0;font-size:32px} header p{margin:8px 0}
-.hero{text-align:center;padding:45px 20px;background:#fff}
-.hero h2{font-size:30px}.hero p{color:#666;line-height:1.6}
-.btn{display:inline-block;padding:14px 24px;margin:8px 5px;border:0;border-radius:30px;text-decoration:none;color:#fff;font-weight:bold;cursor:pointer}
-.whatsapp{background:#25D366}.call{background:#0757b8}.copy{background:#ff9800}
-.section{padding:30px 18px;max-width:700px;margin:auto}.section h2{text-align:center;margin-bottom:25px}
-.card{background:#fff;padding:22px;margin:15px 0;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
-.card h3{margin-top:0}.price{color:#0757b8;font-size:20px;font-weight:bold}
-label{display:block;font-weight:bold;margin-bottom:8px}
-select,input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font-size:16px;background:#fff}
-#totalPrice{background:#eaf5ff;padding:15px;border-radius:10px;font-size:20px;font-weight:bold;color:#0757b8;text-align:center}
-.note{background:#fff8e1;padding:14px;border-radius:10px;font-size:14px;line-height:1.5}
-.about{background:#eaf5ff;text-align:center;padding:35px 20px}.about p{line-height:1.7;color:#555}
-footer{background:#111;color:#fff;text-align:center;padding:25px 15px}footer p{margin:7px}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#f7fbff;
+  color:#172033;
+  line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+  background:linear-gradient(135deg,#063b82,#087bea,#38bdf8);
+  color:white;
+  padding:22px 18px 70px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+
+header:before{
+  content:"";
+  position:absolute;
+  width:280px;
+  height:280px;
+  border-radius:50%;
+  background:rgba(255,255,255,.08);
+  top:-120px;
+  right:-80px;
+}
+
+.logo{
+  width:110px;
+  height:110px;
+  margin:auto;
+  border-radius:50%;
+  background:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:55px;
+  box-shadow:0 10px 30px rgba(0,0,0,.18);
+  position:relative;
+  z-index:2;
+}
+
+header h1{
+  font-size:38px;
+  margin:12px 0 2px;
+  letter-spacing:.5px;
+  position:relative;
+  z-index:2;
+}
+
+.tagline{
+  font-size:15px;
+  opacity:.95;
+  position:relative;
+  z-index:2;
+}
+
+/* HERO */
+
+.hero{
+  max-width:850px;
+  margin:-35px auto 0;
+  padding:38px 22px;
+  text-align:center;
+  background:white;
+  border-radius:28px;
+  box-shadow:0 15px 45px rgba(0,60,120,.12);
+  position:relative;
+  z-index:2;
+}
+
+.hero h2{
+  color:#073b82;
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#657084;
+  max-width:650px;
+  margin:auto;
+}
+
+.badges{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:22px 0;
+}
+
+.badge{
+  background:#eef7ff;
+  color:#0757b8;
+  padding:8px 13px;
+  border-radius:30px;
+  font-size:13px;
+  font-weight:bold;
+}
+
+/* BUTTONS */
+
+.btn{
+  display:inline-block;
+  border:0;
+  padding:14px 23px;
+  margin:6px;
+  border-radius:50px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.whatsapp{
+  background:#20c76a;
+}
+
+.call{
+  background:#0757b8;
+}
+
+.order{
+  background:#ff9f1c;
+}
+
+/* SECTIONS */
+
+.section{
+  max-width:900px;
+  margin:auto;
+  padding:65px 18px 20px;
+}
+
+.section-title{
+  text-align:center;
+  color:#073b82;
+  font-size:29px;
+  margin-bottom:10px;
+}
+
+.section-subtitle{
+  text-align:center;
+  color:#737d8c;
+  margin-bottom:30px;
+}
+
+/* PRODUCTS */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  padding:25px 20px;
+  box-shadow:0 7px 25px rgba(0,60,120,.08);
+  border:1px solid #edf3f9;
+  transition:.25s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(0,60,120,.13);
+}
+
+.card-icon{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.card h3{
+  color:#073b82;
+  margin-bottom:7px;
+}
+
+.card p{
+  color:#697586;
+  font-size:14px;
+}
+
+.price{
+  color:#087bea;
+  font-size:19px;
+  font-weight:bold;
+  margin-top:12px;
+}
+
+/* WHY */
+
+.why{
+  background:#eaf5ff;
+  margin-top:50px;
+  padding:60px 18px;
+}
+
+.why-grid{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:18px;
+}
+
+.why-box{
+  background:white;
+  border-radius:18px;
+  padding:22px;
+  text-align:center;
+  box-shadow:0 5px 20px rgba(0,60,120,.06);
+}
+
+.why-box .icon{
+  font-size:34px;
+}
+
+.why-box h3{
+  color:#073b82;
+  margin:8px 0;
+  font-size:18px;
+}
+
+.why-box p{
+  color:#697586;
+  font-size:13px;
+}
+
+/* ORDER */
+
+.order-card{
+  background:white;
+  border-radius:25px;
+  padding:25px 20px;
+  box-shadow:0 10px 35px rgba(0,60,120,.10);
+}
+
+label{
+  display:block;
+  font-weight:bold;
+  margin:15px 0 7px;
+  color:#26364d;
+}
+
+select,
+input,
+textarea{
+  width:100%;
+  padding:14px;
+  border:1px solid #dce5ef;
+  border-radius:12px;
+  font-size:16px;
+  outline:none;
+  background:#fff;
+}
+
+select:focus,
+input:focus,
+textarea:focus{
+  border-color:#1597ff;
+}
+
+#totalPrice{
+  margin:20px 0;
+  padding:16px;
+  border-radius:14px;
+  text-align:center;
+  background:#eef8ff;
+  color:#0757b8;
+  font-size:21px;
+  font-weight:bold;
+}
+
+.note{
+  background:#fff8e6;
+  padding:13px;
+  border-radius:12px;
+  color:#735500;
+  font-size:13px;
+  margin-bottom:10px;
+}
+
+/* TRUST */
+
+.trust{
+  max-width:900px;
+  margin:50px auto;
+  padding:30px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#063b82,#087bea);
+  color:white;
+  border-radius:25px;
+}
+
+.trust h2{
+  margin-bottom:10px;
+}
+
+.trust p{
+  opacity:.92;
+}
+
+/* ABOUT */
+
+.about{
+  background:white;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.about p{
+  max-width:700px;
+  margin:10px auto;
+  color:#697586;
+}
+
+/* FOOTER */
+
+footer{
+  background:#0c1726;
+  color:white;
+  text-align:center;
+  padding:35px 18px;
+}
+
+footer p{
+  margin:6px;
+  color:#cbd5e1;
+}
+
+footer strong{
+  color:white;
+}
+
+/* FLOATING BUTTONS */
+
+.floating{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-decoration:none;
+  font-size:27px;
+  box-shadow:0 8px 25px rgba(0,0,0,.22);
+  z-index:99;
+}
+
+.float-wa{
+  background:#20c76a;
+  bottom:88px;
+}
+
+.float-call{
+  background:#0757b8;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  header h1{
+    font-size:32px;
+  }
+
+  .hero{
+    margin:-25px 12px 0;
+    padding:30px 16px;
+  }
+
+  .hero h2{
+    font-size:25px;
+  }
+
+  .section{
+    padding-top:48px;
+  }
+
+  .section-title{
+    font-size:25px;
+  }
+
+  .btn{
+    width:90%;
+    margin:6px auto;
+  }
+
+  .products{
+    grid-template-columns:1fr;
+  }
+
+}
+
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
+
 <header>
-<div class="logo">🥛</div>
-<h1>Vishwas Dairy</h1>
-<p>Pure Milk. Pure Vishwas.</p>
+
+  <div class="logo">🥛</div>
+
+  <h1>Vishwas Dairy</h1>
+
+  <div class="tagline">
+    Pure Milk. Pure Vishwas.
+  </div>
+
 </header>
 
+
+<!-- HERO -->
+
 <section class="hero">
-<h2>શુદ્ધ દૂધ, સાચો વિશ્વાસ ❤️</h2>
-<p>તમારા પરિવાર માટે તાજું અને ગુણવત્તાયુક્ત દૂધ અને dairy products.</p>
-<a class="btn whatsapp" href="https://wa.me/919081550731" target="_blank">💬 WhatsApp</a>
-<a class="btn call" href="tel:+919081550731">📞 Call Now</a>
+
+  <h2>શુદ્ધ દૂધ, સાચો વિશ્વાસ ❤️</h2>
+
+  <p>
+    તમારા પરિવાર માટે તાજું, શુદ્ધ અને ગુણવત્તાયુક્ત દૂધ —
+    વિશ્વાસ સાથે તમારા ઘર સુધી.
+  </p>
+
+  <div class="badges">
+
+    <span class="badge">🥛 Fresh Milk</span>
+
+    <span class="badge">❤️ Trusted Quality</span>
+
+    <span class="badge">🚚 Home Delivery</span>
+
+  </div>
+
+  <a
+    class="btn whatsapp"
+    href="https://api.whatsapp.com/send?phone=919081550731"
+    target="_blank">
+    💬 WhatsApp
+  </a>
+
+  <a
+    class="btn call"
+    href="tel:+919081550731">
+    📞 Call Now
+  </a>
+
+  <a
+    class="btn order"
+    href="#subscription">
+    🛒 Order Milk
+  </a>
+
 </section>
+
+
+<!-- PRODUCTS -->
 
 <section class="section">
-<h2>અમારા Products 🥛</h2>
-<div class="card"><h3>🐃 Buffalo Milk</h3><p>દરરોજ તાજું અને શુદ્ધ ભેંસનું દૂધ.</p><div class="price">₹70 / Liter</div></div>
-<div class="card"><h3>🐄 Cow Milk</h3><p>તાજું અને ગુણવત્તાયુક્ત ગાયનું દૂધ.</p><div class="price">₹50 / Liter</div></div>
-<div class="card"><h3>🥣 Fresh Dahi</h3><p>તાજું અને સ્વાદિષ્ટ દહીં.</p><div class="price">Contact Us</div></div>
-<div class="card"><h3>🧀 Fresh Paneer</h3><p>શુદ્ધ દૂધમાંથી બનાવેલું તાજું પનીર.</p><div class="price">Contact Us</div></div>
+
+  <h2 class="section-title">
+    અમારા Products 🥛
+  </h2>
+
+  <p class="section-subtitle">
+    તમારા પરિવાર માટે પસંદ કરેલા quality dairy products
+  </p>
+
+  <div class="products">
+
+    <div class="card">
+
+      <div class="card-icon">🐃</div>
+
+      <h3>Buffalo Milk</h3>
+
+      <p>
+        દરરોજ તાજું અને શુદ્ધ ભેંસનું દૂધ.
+      </p>
+
+      <div class="price">
+        ₹70 / Liter
+      </div>
+
+    </div>
+
+
+    <div class="card">
+
+      <div class="card-icon">🐄</div>
+
+      <h3>Cow Milk</h3>
+
+      <p>
+        તાજું અને ગુણવત્તાયુક્ત ગાયનું દૂધ.
+      </p>
+
+      <div class="price">
+        ₹50 / Liter
+      </div>
+
+    </div>
+
+
+    <div class="card">
+
+      <div class="card-icon">🥣</div>
+
+      <h3>Fresh Dahi</h3>
+
+      <p>
+        તાજું અને સ્વાદિષ્ટ દહીં.
+      </p>
+
+      <div class="price">
+        Contact Us
+      </div>
+
+    </div>
+
+
+    <div class="card">
+
+      <div class="card-icon">🧀</div>
+
+      <h3>Fresh Paneer</h3>
+
+      <p>
+        શુદ્ધ દૂધમાંથી બનાવેલું તાજું પનીર.
+      </p>
+
+      <div class="price">
+        Contact Us
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
-<section class="section">
-<h2>🥛 Milk Subscription</h2>
-<div class="card">
 
-<label for="milkType">Milk Type</label>
-<select id="milkType" onchange="calculatePrice()">
-<option value="Buffalo Milk">Buffalo Milk</option>
-<option value="Cow Milk">Cow Milk</option>
-</select><br><br>
+<!-- WHY VISHWAS -->
 
-<label for="quantity">Quantity</label>
-<select id="quantity" onchange="calculatePrice()">
-<option value="500 ml">500 ml</option>
-<option value="1 Liter">1 Liter</option>
-<option value="2 Liter">2 Liter</option>
-</select><br><br>
+<section class="why">
 
-<label for="startDate">Start Date</label>
-<input type="date" id="startDate"><br><br>
+  <h2 class="section-title">
+    શા માટે Vishwas Dairy?
+  </h2>
 
-<label for="customerName">તમારું નામ</label>
-<input type="text" id="customerName" placeholder="તમારું નામ લખો"><br><br>
+  <p class="section-subtitle">
+    Quality અને trust અમારી પ્રથમ priority છે.
+  </p>
 
-<label for="customerPhone">મોબાઇલ નંબર</label>
-<input type="tel" id="customerPhone" inputmode="numeric" maxlength="10" placeholder="10 digit mobile number"><br><br>
+  <div class="why-grid">
 
-<label for="customerAddress">સરનામું</label>
-<textarea id="customerAddress" placeholder="તમારું સંપૂર્ણ સરનામું લખો" rows="3"></textarea><br><br>
+    <div class="why-box">
 
-<p id="totalPrice">💰 Total Price: ₹35</p>
+      <div class="icon">🥛</div>
 
-<p class="note">
-⚠️ જો આ page preview માં WhatsApp સીધું ન ખુલે, તો નીચેનું
-<strong>📋 Order Copy કરો</strong> દબાવો અને WhatsApp માં paste કરીને મોકલો.
-</p>
+      <h3>Fresh Milk</h3>
 
-<button class="btn whatsapp" type="button" onclick="openWhatsApp()">📲 WhatsApp પર Order કરો</button>
-<button class="btn copy" type="button" onclick="copyOrder()">📋 Order Copy કરો</button>
+      <p>
+        દરરોજ તાજું દૂધ.
+      </p>
 
-</div>
+    </div>
+
+
+    <div class="why-box">
+
+      <div class="icon">✅</div>
+
+      <h3>Quality</h3>
+
+      <p>
+        ગુણવત્તા પર ખાસ ધ્યાન.
+      </p>
+
+    </div>
+
+
+    <div class="why-box">
+
+      <div class="icon">❤️</div>
+
+      <h3>Trust</h3>
+
+      <p>
+        ગ્રાહકોનો વિશ્વાસ અમારી ઓળખ.
+      </p>
+
+    </div>
+
+
+    <div class="why-box">
+
+      <div class="icon">🚚</div>
+
+      <h3>Home Delivery</h3>
+
+      <p>
+        તમારા ઘર સુધી delivery.
+      </p>
+
+    </div>
+
+  </div>
+
 </section>
+
+
+<!-- SUBSCRIPTION -->
+
+<section class="section" id="subscription">
+
+  <h2 class="section-title">
+    🥛 Milk Subscription
+  </h2>
+
+  <p class="section-subtitle">
+    ઘરે દૂધ મંગાવવા માટે નીચેની વિગતો ભરો.
+  </p>
+
+
+  <div class="order-card">
+
+
+    <!-- MILK TYPE -->
+
+    <label for="milkType">
+      Milk Type
+    </label>
+
+    <select
+      id="milkType"
+      onchange="calculatePrice()">
+
+      <option value="Buffalo Milk">
+        Buffalo Milk
+      </option>
+
+      <option value="Cow Milk">
+        Cow Milk
+      </option>
+
+    </select>
+
+
+    <!-- QUANTITY -->
+
+    <label for="quantity">
+      Quantity
+    </label>
+
+    <select
+      id="quantity"
+      onchange="calculatePrice()">
+
+      <option value="500 ml">
+        500 ml
+      </option>
+
+      <option value="1 Liter">
+        1 Liter
+      </option>
+
+      <option value="2 Liter">
+        2 Liter
+      </option>
+
+    </select>
+
+
+    <!-- START DATE -->
+
+    <label for="startDate">
+      Start Date
+    </label>
+
+    <input
+      type="date"
+      id="startDate">
+
+
+    <!-- CUSTOMER NAME -->
+
+    <label for="customerName">
+      તમારું નામ
+    </label>
+
+    <input
+      type="text"
+      id="customerName"
+      placeholder="તમારું નામ લખો">
+
+
+    <!-- MOBILE -->
+
+    <label for="customerPhone">
+      મોબાઇલ નંબર
+    </label>
+
+    <input
+      type="tel"
+      id="customerPhone"
+      inputmode="numeric"
+      maxlength="10"
+      placeholder="10 digit mobile number">
+
+
+    <!-- ADDRESS -->
+
+    <label for="customerAddress">
+      સરનામું
+    </label>
+
+    <textarea
+      id="customerAddress"
+      placeholder="તમારું સંપૂર્ણ સરનામું લખો"
+      rows="3"></textarea>
+
+
+    <!-- PRICE -->
+
+    <p id="totalPrice">
+      💰 Total Price: ₹35
+    </p>
+
+
+    <div class="note">
+      Order button દબાવ્યા પછી WhatsAppમાં order message તૈયાર થઈ જશે.
+    </div>
+
+
+    <!-- WHATSAPP ORDER -->
+
+    <button
+      class="btn whatsapp"
+      type="button"
+      onclick="openWhatsApp()">
+
+      📲 WhatsApp પર Order કરો
+
+    </button>
+
+
+    <!-- COPY ORDER -->
+
+    <button
+      class="btn order"
+      type="button"
+      onclick="copyOrder()">
+
+      📋 Order Copy કરો
+
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- TRUST -->
+
+<section class="trust">
+
+  <h2>
+    Pure Milk. Pure Vishwas. ❤️
+  </h2>
+
+  <p>
+    તમારા પરિવારની સારી પસંદગી માટે —
+    Vishwas Dairy.
+  </p>
+
+</section>
+
+
+<!-- ABOUT -->
 
 <section class="about">
-<h2>About Vishwas Dairy</h2>
-<p>Vishwas Dairyનો હેતુ ગ્રાહકો સુધી શુદ્ધ, તાજું અને વિશ્વાસભર્યું dairy product પહોંચાડવાનો છે.</p>
-<p><b>Pure Milk. Pure Vishwas.</b></p>
+
+  <h2 class="section-title">
+    About Vishwas Dairy
+  </h2>
+
+  <p>
+    Vishwas Dairyનો હેતુ ગ્રાહકો સુધી
+    શુદ્ધ, તાજું અને વિશ્વાસભર્યું dairy product
+    પહોંચાડવાનો છે.
+  </p>
+
+  <p>
+    <b>Pure Milk. Pure Vishwas.</b>
+  </p>
+
 </section>
 
+
+<!-- FOOTER -->
+
 <footer>
-<p>🥛 <b>Vishwas Dairy</b></p>
-<p>Pure Milk. Pure Vishwas.</p>
-<p>📞 Contact us for Milk Subscription</p>
-<p>© 2026 Vishwas Dairy</p>
+
+  <p>
+    🥛 <strong>Vishwas Dairy</strong>
+  </p>
+
+  <p>
+    Pure Milk. Pure Vishwas.
+  </p>
+
+  <p>
+    📞 Contact us for Milk Subscription
+  </p>
+
+  <p>
+    © 2026 Vishwas Dairy
+  </p>
+
 </footer>
 
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+  class="floating float-wa"
+  href="https://api.whatsapp.com/send?phone=919081550731"
+  target="_blank"
+  aria-label="WhatsApp">
+
+  💬
+
+</a>
+
+
+<!-- FLOATING CALL -->
+
+<a
+  class="floating float-call"
+  href="tel:+919081550731"
+  aria-label="Call">
+
+  📞
+
+</a>
+
+
 <script>
+
 const WHATSAPP_NUMBER = "919081550731";
 
-function getPrice() {
-  const milk = document.getElementById("milkType").value;
-  const quantity = document.getElementById("quantity").value;
-  let price = milk === "Buffalo Milk" ? 70 : 50;
 
-  if (quantity === "500 ml") price = price / 2;
-  else if (quantity === "2 Liter") price = price * 2;
+/* PRICE */
+
+function getPrice(){
+
+  const milk =
+    document.getElementById("milkType").value;
+
+  const quantity =
+    document.getElementById("quantity").value;
+
+
+  let price =
+    milk === "Buffalo Milk" ? 70 : 50;
+
+
+  if(quantity === "500 ml"){
+
+    price = price / 2;
+
+  }
+
+  else if(quantity === "2 Liter"){
+
+    price = price * 2;
+
+  }
+
 
   return price;
+
 }
 
-function calculatePrice() {
+
+/* DISPLAY PRICE */
+
+function calculatePrice(){
+
   const price = getPrice();
-  document.getElementById("totalPrice").textContent = "💰 Total Price: ₹" + price;
+
+  document.getElementById("totalPrice").textContent =
+    "💰 Total Price: ₹" + price;
+
 }
 
-function makeOrderMessage() {
-  const name = document.getElementById("customerName").value.trim();
-  const phone = document.getElementById("customerPhone").value.trim();
-  const address = document.getElementById("customerAddress").value.trim();
-  const milk = document.getElementById("milkType").value;
-  const quantity = document.getElementById("quantity").value;
-  const date = document.getElementById("startDate").value;
-  const price = getPrice();
 
-  if (!name) { alert("કૃપા કરીને તમારું નામ લખો."); return null; }
-  if (!/^[0-9]{10}$/.test(phone)) { alert("કૃપા કરીને 10 digit mobile number લખો."); return null; }
-  if (!address) { alert("કૃપા કરીને તમારું સરનામું લખો."); return null; }
-  if (!date) { alert("કૃપા કરીને Start Date પસંદ કરો."); return null; }
+/* ORDER MESSAGE */
 
-  return "Vishwas Dairy Order\n\n" +
+function makeOrderMessage(){
+
+  const name =
+    document.getElementById("customerName").value.trim();
+
+  const phone =
+    document.getElementById("customerPhone").value.trim();
+
+  const address =
+    document.getElementById("customerAddress").value.trim();
+
+  const milk =
+    document.getElementById("milkType").value;
+
+  const quantity =
+    document.getElementById("quantity").value;
+
+  const date =
+    document.getElementById("startDate").value;
+
+  const price =
+    getPrice();
+
+
+  if(!name){
+
+    alert("કૃપા કરીને તમારું નામ લખો.");
+
+    return null;
+
+  }
+
+
+  if(!/^[0-9]{10}$/.test(phone)){
+
+    alert("કૃપા કરીને 10 digit mobile number લખો.");
+
+    return null;
+
+  }
+
+
+  if(!address){
+
+    alert("કૃપા કરીને તમારું સરનામું લખો.");
+
+    return null;
+
+  }
+
+
+  if(!date){
+
+    alert("કૃપા કરીને Start Date પસંદ કરો.");
+
+    return null;
+
+  }
+
+
+  return (
+
+    "🥛 Vishwas Dairy Order\n\n" +
+
     "Name: " + name + "\n" +
+
     "Mobile: " + phone + "\n" +
+
     "Address: " + address + "\n\n" +
+
     "Milk: " + milk + "\n" +
+
     "Quantity: " + quantity + "\n" +
+
     "Start Date: " + date + "\n" +
-    "Price: Rs. " + price;
+
+    "Price: Rs. " + price + "\n\n" +
+
+    "Pure Milk. Pure Vishwas. ❤️"
+
+  );
+
 }
 
-function openWhatsApp() {
-  const message = makeOrderMessage();
-  if (!message) return;
 
-  // Normal HTTPS URL only. No whatsapp:// scheme.
-  const url = "https://api.whatsapp.com/send?phone=" +
-              WHATSAPP_NUMBER + "&text=" + encodeURIComponent(message);
+/* WHATSAPP */
+
+function openWhatsApp(){
+
+  const message =
+    makeOrderMessage();
+
+  if(!message) return;
+
+
+  const url =
+    "https://api.whatsapp.com/send?phone=" +
+    WHATSAPP_NUMBER +
+    "&text=" +
+    encodeURIComponent(message);
+
 
   window.location.href = url;
+
 }
 
-function copyOrder() {
-  const message = makeOrderMessage();
-  if (!message) return;
 
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(message).then(function() {
-      alert("✅ Order copy થઈ ગયો. હવે WhatsApp ખોલીને Paste કરો.");
-    }).catch(function() {
-      fallbackCopy(message);
-    });
-  } else {
-    fallbackCopy(message);
+/* COPY ORDER */
+
+function copyOrder(){
+
+  const message =
+    makeOrderMessage();
+
+  if(!message) return;
+
+
+  if(
+    navigator.clipboard &&
+    navigator.clipboard.writeText
+  ){
+
+    navigator.clipboard
+      .writeText(message)
+      .then(function(){
+
+        alert(
+          "✅ Order copy થઈ ગયો. હવે WhatsApp ખોલીને Paste કરો."
+        );
+
+      })
+      .catch(function(){
+
+        fallbackCopy(message);
+
+      });
+
   }
+
+  else{
+
+    fallbackCopy(message);
+
+  }
+
 }
 
-function fallbackCopy(text) {
-  const area = document.createElement("textarea");
+
+/* FALLBACK COPY */
+
+function fallbackCopy(text){
+
+  const area =
+    document.createElement("textarea");
+
   area.value = text;
+
   document.body.appendChild(area);
+
   area.select();
+
   document.execCommand("copy");
+
   document.body.removeChild(area);
-  alert("✅ Order copy થઈ ગયો. હવે WhatsApp ખોલીને Paste કરો.");
+
+
+  alert(
+    "✅ Order copy થઈ ગયો. હવે WhatsApp ખોલીને Paste કરો."
+  );
+
 }
+
+
+/* INITIAL PRICE */
 
 calculatePrice();
+
+
+/* MINIMUM START DATE = TODAY */
+
+const today =
+  new Date().toISOString().split("T")[0];
+
+document.getElementById("startDate").min =
+  today;
+
 </script>
+
 </body>
-</html>
+      </html>
